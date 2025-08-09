@@ -1,0 +1,94 @@
+/* Estilos gerais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #121212;
+  color: #fff;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+h1, h2, h3 {
+  font-family: 'Arial', sans-serif;
+  color: #fff;
+}
+
+/* Cabeçalho */
+.header {
+  background: linear-gradient(45deg, #f50057, #9c27b0);
+  padding: 30px 0;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.header h1 {
+  font-size: 3em;
+  text-transform: uppercase;
+}
+
+.header p {
+  font-size: 1.2em;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-top: 10px;
+}
+
+/* Programação */
+.programacao {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.programacao h2 {
+  font-size: 2.5em;
+  margin-bottom: 30px;
+}
+
+.eventos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.evento {
+  background-color: #333;
+  padding: 20px;
+  width: 280px;
+  border-radius: 8px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.evento h3 {
+  color: #f50057;
+  font-size: 1.6em;
+  margin-bottom: 10px;
+}
+
+.evento p {
+  color: #aaa;
+  font-size: 1em;
+}
+
+/* Rodapé */
+.footer {
+  background-color: #1a1a1a;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 50px;
+  font-size: 0.9em;
+}
+
+.footer p {
+  color: #bbb;
+}
+
